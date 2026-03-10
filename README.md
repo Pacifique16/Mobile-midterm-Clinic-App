@@ -8,6 +8,23 @@ A comprehensive Android application for managing clinic operations including pat
 - **Project ID**: 26937
 - **Project Type**: Midterm Clinic Management Application
 
+## Screenshots
+
+### Home Page
+![Home Page](images/home%20page%20.png)
+
+### Adding a Patient
+![Adding a Patient](images/adding%20a%20patient.png)
+
+### Adding an Appointment
+![Adding an Appointment](images/adding%20an%20appointment.png)
+
+### Adding a Consultation
+![Adding a Consultation](images/adding%20a%20consultation.png)
+
+### Patient List
+![Patient List](images/patient%20list.png)
+
 ## Features Implemented
 
 ### 1. Multi-Screen Navigation
