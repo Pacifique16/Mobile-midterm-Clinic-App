@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F5F5F5"
+    android:padding="16dp">
+
+    <ImageView
+        android:id="@+id/ivClinicLogo"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:layout_gravity="center"
+        android:layout_marginTop="20dp"
+        android:src="@drawable/clinic_logo"
+        android:scaleType="fitCenter"
+        android:adjustViewBounds="true"/>
+
+    <TextView
+        android:id="@+id/tvClinicName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginTop="16dp"
+        android:text="HealthCare Clinic"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#2C3E50"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginTop="8dp"
+        android:text="Management System"
+        android:textSize="16sp"
+        android:textColor="#7F8C8D"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginTop="40dp">
+
+        <Button
+            android:id="@+id/btnPatients"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="Add Patient"
+            android:textSize="16sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#3498DB"
+            android:layout_marginBottom="12dp"/>
+
+        <Button
+            android:id="@+id/btnAppointments"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="Add Appointment"
+            android:textSize="16sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#2ECC71"
+            android:layout_marginBottom="12dp"/>
+
+        <Button
+            android:id="@+id/btnConsultations"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="Add Consultation"
+            android:textSize="16sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#E74C3C"
+            android:layout_marginBottom="12dp"/>
+
+        <Button
+            android:id="@+id/btnViewPatients"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="View Patients"
+            android:textSize="16sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#9B59B6"/>
+
+    </LinearLayout>
+
+</LinearLayout>
