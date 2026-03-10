@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F5F5F5">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="#E74C3C"
+        android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar"/>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Select Appointment"
+                android:textSize="14sp"
+                android:textColor="#2C3E50"
+                android:layout_marginTop="8dp"/>
+
+            <Spinner
+                android:id="@+id/spinnerAppointment"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:background="@drawable/edit_text_background"
+                android:padding="12dp"
+                android:layout_marginTop="4dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Diagnosis"
+                android:textSize="14sp"
+                android:textColor="#2C3E50"
+                android:layout_marginTop="16dp"/>
+
+            <EditText
+                android:id="@+id/etDiagnosis"
+                android:layout_width="match_parent"
+                android:layout_height="100dp"
+                android:hint="Enter diagnosis"
+                android:padding="12dp"
+                android:gravity="top"
+                android:background="@drawable/edit_text_background"
+                android:layout_marginTop="4dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Prescription"
+                android:textSize="14sp"
+                android:textColor="#2C3E50"
+                android:layout_marginTop="16dp"/>
+
+            <EditText
+                android:id="@+id/etPrescription"
+                android:layout_width="match_parent"
+                android:layout_height="100dp"
+                android:hint="Enter prescription"
+                android:padding="12dp"
+                android:gravity="top"
+                android:background="@drawable/edit_text_background"
+                android:layout_marginTop="4dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Consultation Fee"
+                android:textSize="14sp"
+                android:textColor="#2C3E50"
+                android:layout_marginTop="16dp"/>
+
+            <EditText
+                android:id="@+id/etFee"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:hint="Enter fee (minimum 10000)"
+                android:inputType="numberDecimal"
+                android:padding="12dp"
+                android:background="@drawable/edit_text_background"
+                android:layout_marginTop="4dp"/>
+
+            <CheckBox
+                android:id="@+id/cbFollowUp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Follow-up Required"
+                android:textSize="16sp"
+                android:textColor="#2C3E50"
+                android:layout_marginTop="16dp"/>
+
+            <Button
+                android:id="@+id/btnSaveConsultation"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:text="Save Consultation"
+                android:textSize="16sp"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#E74C3C"
+                android:layout_marginTop="32dp"/>
+
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>
