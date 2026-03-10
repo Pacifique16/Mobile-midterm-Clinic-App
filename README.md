@@ -9,20 +9,19 @@ A comprehensive Android application for managing clinic operations including pat
 
 ## Screenshots
 
-### Home Page
-![Home Page](images/home%20page%20.png)
-
-### Adding a Patient
-![Adding a Patient](images/adding%20a%20patient.png)
-
-### Adding an Appointment
-![Adding an Appointment](images/adding%20an%20appointment.png)
-
-### Adding a Consultation
-![Adding a Consultation](images/adding%20a%20consultation.png)
-
-### Patient List
-![Patient List](images/patient%20list.png)
+<table>
+  <tr>
+    <td><img src="images/home%20page%20.png" width="400" alt="Home Page"/><br/><b>Home Page</b></td>
+    <td><img src="images/adding%20a%20patient.png" width="400" alt="Adding a Patient"/><br/><b>Adding a Patient</b></td>
+  </tr>
+  <tr>
+    <td><img src="images/adding%20an%20appointment.png" width="400" alt="Adding an Appointment"/><br/><b>Adding an Appointment</b></td>
+    <td><img src="images/adding%20a%20consultation.png" width="400" alt="Adding a Consultation"/><br/><b>Adding a Consultation</b></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><img src="images/patient%20list.png" width="400" alt="Patient List"/><br/><b>Patient List</b></td>
+  </tr>
+</table>
 
 ## Features Implemented
 
