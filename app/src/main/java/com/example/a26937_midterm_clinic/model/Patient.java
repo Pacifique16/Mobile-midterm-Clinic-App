@@ -63,4 +63,14 @@ public class Patient {
     public void setBirthDate(String birthDate) {
         this.birthDate = birthDate;
     }
+
+    private int appointmentCount;
+
+    public int getAppointmentCount() {
+        return appointmentCount;
+    }
+
+    public void setAppointmentCount(int appointmentCount) {
+        this.appointmentCount = appointmentCount;
+    }
 }

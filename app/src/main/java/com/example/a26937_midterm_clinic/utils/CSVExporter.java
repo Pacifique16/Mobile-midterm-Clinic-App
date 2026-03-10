@@ -23,14 +23,15 @@ public class CSVExporter {
             File file = new File(exportDir, "patients_" + System.currentTimeMillis() + ".csv");
             FileWriter writer = new FileWriter(file);
             
-            writer.append("ID,Full Name,Phone,Gender,Birth Date\n");
+            writer.append("ID,Full Name,Phone,Gender,Birth Date,Total Appointments\n");
             
             for (Patient patient : patients) {
                 writer.append(String.valueOf(patient.getId())).append(",");
                 writer.append(patient.getFullName()).append(",");
                 writer.append(patient.getPhone()).append(",");
                 writer.append(patient.getGender()).append(",");
-                writer.append(patient.getBirthDate()).append("\n");
+                writer.append(patient.getBirthDate()).append(",");
+                writer.append(String.valueOf(patient.getAppointmentCount())).append("\n");
             }
             
             writer.flush();

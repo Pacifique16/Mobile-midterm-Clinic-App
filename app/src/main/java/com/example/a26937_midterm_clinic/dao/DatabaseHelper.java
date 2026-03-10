@@ -99,7 +99,9 @@ public class DatabaseHelper extends SQLiteOpenHelper {
         Cursor cursor = null;
         try {
             db = this.getReadableDatabase();
-            cursor = db.query(TABLE_PATIENTS, null, null, null, null, null, "full_name ASC");
+            cursor = db.rawQuery("SELECT p.id, p.full_name, p.phone, p.gender, p.birth_date, COUNT(a.id) as appointment_count " +
+                    "FROM " + TABLE_PATIENTS + " p LEFT JOIN " + TABLE_APPOINTMENTS + " a ON p.id = a.patient_id " +
+                    "GROUP BY p.id ORDER BY p.full_name ASC", null);
             if (cursor.moveToFirst()) {
                 do {
                     Patient patient = new Patient(
@@ -109,6 +111,7 @@ public class DatabaseHelper extends SQLiteOpenHelper {
                             cursor.getString(3),
                             cursor.getString(4)
                     );
+                    patient.setAppointmentCount(cursor.getInt(5));
                     patients.add(patient);
                 } while (cursor.moveToNext());
             }
